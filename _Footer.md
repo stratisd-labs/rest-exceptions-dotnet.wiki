@@ -1,0 +1,1 @@
+Copyright (c) [Stratis Dermanoutsos](https://github.com/Stratis-Dermanoutsos) 2025
