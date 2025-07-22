@@ -4,7 +4,7 @@ Here you can find anything on [RestExceptions](https://www.nuget.org/packages/Re
 
 ## Table of contents
 
-1. [Basic usage]()
+1. [Basic usage](https://github.com/Stratis-Dermanoutsos/RestExceptions/wiki/1.-Basic-usage)
 2. [Custom error message]()
 3. [Extra response properties]()
 4. [Override `ProblemDetails` builder]()
